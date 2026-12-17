@@ -18,7 +18,8 @@
 <p align="center">
   <a href="#overview">Overview</a> ·
   <a href="#repository-layout">Repository layout</a> ·
-  <a href="#quick-start">Quick start</a>
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#citation">Citation</a>
 </p>
 
 ## Overview
@@ -66,6 +67,19 @@ python -m multitask.evaluate_checkpoints --type-mode onehot --tasks parity5
 ```
 
 Each directory holds further scripts. [`multitask/README.md`](multitask/README.md) describes the datasets and options.
+
+## Citation
+
+If you find this work useful, please cite our paper:
+
+```bibtex
+@article{lopes2026geometry,
+  title={The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning},
+  author={Lopes, Cristina V and Li, Yuangang and Chen, Justin Tian Jin and Krone-Martins, Alberto and Ma, Iris and Misu, Md Rakib Hossain},
+  journal={arXiv preprint arXiv:2609.32927},
+  year={2026}
+}
+```
 
 ## License
 
