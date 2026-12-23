@@ -73,11 +73,19 @@ Each directory holds further scripts. [`multitask/README.md`](multitask/README.m
 If you find this work useful, please cite our paper:
 
 ```bibtex
-@article{lopes2026geometry,
-  title={The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning},
-  author={Lopes, Cristina V and Li, Yuangang and Chen, Justin Tian Jin and Krone-Martins, Alberto and Ma, Iris and Misu, Md Rakib Hossain},
-  journal={arXiv preprint arXiv:2609.32927},
-  year={2026}
+@inproceedings{lopes2026geometry,
+  author       = {Cristina V. Lopes and
+                  Yuangang Li and
+                  Justin Tian Jin Chen and
+                  Alberto Krone{-}Martins and
+                  Iris Ma and
+                  Md Rakib Hossain Misu},
+  title        = {The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning},
+  booktitle    = {The Fifteenth International Conference on Learning Representations,
+                  {ICLR} 2027, San Francisco, CA, USA, Apr 26-30, 2027},
+  publisher    = {OpenReview.net},
+  year         = {2027},
+  url          = {https://openreview.net/forum?id=kNE7WNxuZK},
 }
 ```
 
